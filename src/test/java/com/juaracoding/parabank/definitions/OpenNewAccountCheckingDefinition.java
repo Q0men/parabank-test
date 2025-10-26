@@ -57,7 +57,6 @@ private DriverContext driverContext;
     String newAccountId = openNewAccountPage.getNewAccountId();
 
     Assert.assertNotNull(newAccountId);
-    System.out.println(newAccountId);
     Assert.assertTrue(newAccountId.length() == 5);
     Assert.assertEquals(openNewAccountPage.getOpenAccountResult(), "Account Opened!");
   }

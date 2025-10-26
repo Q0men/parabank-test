@@ -14,13 +14,16 @@ import org.testng.annotations.BeforeClass;
     "com.juaracoding.parabank.hooks",
     "com.juaracoding.parabank.definitions",
   },
-  tags = (""),
-  plugin = { "pretty", "html:target/cucumber-reports.html" } 
+  // tags = ("@Auth, @SmokeTest"),
+  plugin = { 
+    "pretty", 
+    "html:target/cucumber-reports.html", 
+    "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
+} 
 )
 public class RunnerTest extends AbstractTestNGCucumberTests {
 
   @BeforeClass
   public void beforeClass() {
-    System.out.println("Ini before class!");
   }
 }
